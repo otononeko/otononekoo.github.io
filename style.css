@@ -1,0 +1,194 @@
+
+/* --------------------
+       全体
+-------------------- */
+
+:root {
+  --theme-color: #e9cf83;
+  --theme-dark: #927849;
+  --theme-light: #fff5d9;
+  --background: #fffbee;
+  --text-color: #75674f;
+  --border-color: #f0e6cc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 35px;
+  background: var(--background);
+  color: var(--text-color);
+  font-family:
+    "Zen Maru Gothic",
+    "M PLUS Rounded 1c",
+    "Hiragino Maru Gothic ProN",
+    sans-serif;
+  line-height: 1.9;
+  letter-spacing: 0.06em;
+}
+
+/* --------------------
+       見出し
+-------------------- */
+
+h1, h2, h3 {
+  color: var(--theme-dark);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+h1 {
+  font-size: 2rem;
+  padding: 15px 20px;
+  background: var(--theme-light);
+  border-radius: 18px;
+  border: none;
+}
+
+h2 {
+  font-size: 1.45rem;
+  padding: 8px 15px;
+  border-left: 5px solid var(--theme-color);
+  border-bottom: 2px dotted var(--border-color);
+  border-radius: 5px;
+}
+
+h3 {
+  font-size: 1.15rem;
+  padding-bottom: 8px;
+  border-bottom: 2px dotted var(--theme-color);
+}
+
+/* --------------------
+        リンク
+-------------------- */
+
+a {
+  color: #b18c4e;
+  text-decoration: none;
+  transition: 0.3s;
+  border-bottom: 1px dotted #d9bd7c;
+}
+
+a:hover {
+  color: #d4a943;
+  border-bottom: 1px solid #d4a943;
+}
+
+/* --------------------
+        リスト
+-------------------- */
+
+ul {
+  list-style: none;
+  padding-left: 5px;
+}
+
+li {
+  padding: 5px 0 5px 28px;
+  position: relative;
+}
+
+li::before {
+  content: "✿";
+  position: absolute;
+  left: 3px;
+  color: #d8b86c;
+}
+
+/* --------------------
+          表
+-------------------- */
+
+table {
+  width: 100%;
+  border-spacing: 0;
+  border-collapse: separate;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fffefa;
+  box-shadow: 0 5px 15px rgba(155, 125, 65, 0.07);
+}
+
+tr {
+  background: #fffefa;
+}
+
+tr:nth-child(even) {
+  background: #fff9e9;
+}
+
+th {
+  background: #f1dfae;
+  color: #806b45;
+  font-weight: 700;
+}
+
+th, td {
+  border-bottom: 1px solid var(--border-color);
+  padding: 13px 16px;
+  text-align: left;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+/* --------------------
+        その他
+-------------------- */
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 18px;
+}
+
+hr {
+  border: none;
+  border-top: 2px dotted #e9d8ad;
+  margin: 30px 0;
+}
+
+blockquote {
+  margin: 20px 0;
+  padding: 18px 22px;
+  background: #fff5d9;
+  border-left: 5px solid #e9cf83;
+  border-radius: 5px 16px 16px 5px;
+}
+
+/* --------------------
+       スマホ対応
+-------------------- */
+
+@media (max-width: 600px) {
+  body {
+    padding: 18px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+
+  table {
+    font-size: 0.85rem;
+  }
+
+  th, td {
+    padding: 9px;
+  }
+}
